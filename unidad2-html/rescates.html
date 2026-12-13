@@ -5,13 +5,16 @@
 <head>
     <title> Casos Registrados | Sistema de Rescate y Adopción Animal </title>
     <meta charset="UTF-8">
-    <meta name="vierport" content="width= device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <link rel="stylesheet" href="style.css">
     </head>
+    
+  
 
     <body>
-    
+      <div class="container" >
         <header>
-            <img src="assests/img/logo.png" alt="Logo del refugio" width="80">
+            <img src="assets/img/logo.png" alt="Logo del refugio" width="80">
             <h1>Sistema de control de Rescate y Adopción Animal</h1>
              <p>Refugio Patitas de Esperanza</p>   
         </header>
@@ -24,10 +27,11 @@
             </ul>
         </nav>
         <main>
-            <section>
+            <section >
                 <h2>Casos de rescate registrados</h2>
                 <p>Listado de los animales rescatados por el refugio.</p>
-
+              
+                <div class="table-wrapper" >
                 <table>
                     <caption>Registro de rescate - Refugio Patitas de Esperanza </caption>
                     <thead>
@@ -42,44 +46,48 @@
                     </thead>
                     <tbody>
                         <tr>
-                            <td>RCT-001</td>
-                            <td>Perro herido en la playa de San Mateo</td>
-                            <td>perros</td>
-                            <td>alta</td>
-                            <td>En tratamiento</td>
-                        </tr>
+    <td>RCT-001</td>
+    <td>Perro herido en la playa de San Mateo</td>
+    <td>Perros</td>
+    <td><span class="badge badge-alta">Alta</span></td>
+    <td>En tratamiento</td>
+</tr>
 
-                        <tr>
-                        <td>RCT-002</td>
-                        <td>Gato abandonado en el mercado</td>
-                        <td>Gato</td>
-                        <td>media</td>
-                        <td>En observación</td>
-                        </tr>
+<tr>
+    <td>RCT-002</td>
+    <td>Gato abandonado en el mercado</td>
+    <td>Gatos</td>
+    <td><span class="badge badge-media">Media</span></td>
+    <td>En observación</td>
+</tr>
 
-                        <tr>
-                         <td>RCT-003</td>
-                         <td>Peresozo con brazo fracturado</td> 
-                         <td>Silvestre</td>
-                         <td>Alta</td>  
-                         <td>En tratamiento</td>
-                        </tr>
-                        <tr>
-                         <td>RCT-004</td>
-                         <td>Ave silvestre con pata fracturada</td>
-                         <td>Silvestre</td>
-                         <td>Media</td>
-                         <td>En observación</td>
-                        </tr>
+<tr>
+    <td>RCT-003</td>
+    <td>Peresozo con brazo fracturado</td>
+    <td>Fauna Silvestre</td>
+    <td><span class="badge badge-alta">Alta</span></td>
+    <td>En tratamiento</td>
+</tr>
+
+<tr>
+    <td>RCT-004</td>
+    <td>Ave silvestre con pata fracturada</td>
+    <td>Fauna Silvestre</td>
+    <td><span class="badge badge-media">Media</span></td>
+    <td>En observación</td>
+</tr>
+
                     </tbody>
                 </table>
+               </div>
             </section>
         </main>
         <footer>
-            <p>Refugio Patitas de Esperanza - Montecristi, Ecuado</p>
+            <p>Refugio Patitas de Esperanza - Montecristi, Ecuador</p>
             <p>Contacto: patitas@esperanza.org | +593 99 486 7003</p>
             <p>&copy; 2026 Todos los derechos reservados.</p>
         </footer>
-
+      </div>
     </body>
+    
 </html>

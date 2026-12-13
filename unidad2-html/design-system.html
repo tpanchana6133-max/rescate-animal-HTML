@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Design System | refugio Patitas de Esperanza</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <img src="assets/img/logo.png" alt="logo del Refugio" width="80">
+            <h1>Design System</h1>
+            <p>Refugio Patitas de Esperanza</p>
+        </header>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="reportar.html">Reportar rescates</a></li>
+                <li><a href="rescates.html">Ver rescates</a></li>
+                <li><a href="design-system.html">Design System</a></li>
+            </ul>
+        </nav>
+
+        <main>
+
+            <!-- 1. VARIABLES -->
+            <section>
+                <h2>1. Variables de color</h2>
+                <p>Cada color del sistema vive en una variable de <code>:root</code>.</p>
+
+                <div class="cards">
+                    <article class="card">
+                        <h3>--color-primary</h3>
+                        <p>#1B7F6B · Color principal de la marca</p>
+                    </article>
+                    <article class="card">
+                        <h3>--color-secondary</h3>
+                        <p>#F08A24 · Color de acento</p>
+                    </article>
+                    <article class="card">
+                        <h3>--color-success</h3>
+                        <p>#2E9E5B · Éxito y adopciones</p>
+                    </article>
+                    <article class="card">
+                        <h3>--color-error</h3>
+                        <p>#F82D17 · Errores y urgencia alta</p>
+                    </article>
+                </div>
+            </section>
+
+            <!-- 2. BOTONES -->
+            <section>
+                <h2>2. Botones</h2>
+                <p>Clase base <code>.btn</code> más una variante de color.</p>
+
+                <button class="btn btn-primary">Botón primario</button>
+                <button class="btn btn-secondary">Botón secundario</button>
+                <button class="btn btn-danger">Botón de peligro</button>
+            </section>
+
+            <!-- 3. FORMULARIOS -->
+            <section>
+                <h2>3. Formularios</h2>
+                <p>Campos con <code>.form-group</code>, <code>.form-label</code> y sus controles.</p>
+
+                <form>
+                    <div class="form-group">
+                        <label class="form-label" for="demo-texto">Campo de texto</label>
+                        <input class="form-input" type="text" id="demo-texto"
+                               placeholder="Escribe algo aquí">
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label" for="demo-select">Lista desplegable</label>
+                        <select class="form-select" id="demo-select">
+                            <option>Seleccione una opción</option>
+                            <option>Perros</option>
+                            <option>Gatos</option>
+                            <option>Fauna silvestre</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <p class="form-label">Botones de opción</p>
+                        <label><input type="radio" name="demo-radio"> Opción A</label>
+                        <label><input type="radio" name="demo-radio"> Opción B</label>
+                        <label><input type="radio" name="demo-radio"> OPción C</label>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label" for="demo-area">Área de texto</label>
+                        <textarea class="form-textarea" id="demo-area" rows="4"></textarea>
+                    </div>
+                </form>
+            </section>
+
+            <!-- 4. TARJETAS -->
+            <section>
+                <h2>4. Tarjetas</h2>
+                <p>Contenedor <code>.cards</code> en grid y tarjetas <code>.card</code>.</p>
+
+                <div class="cards">
+                    <article class="card">
+                        <h3>Tarjeta de ejemplo</h3>
+                        <p>Texto secundario dentro de la tarjeta.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Otra tarjeta</h3>
+                        <p>Pasa el mouse para ver el efecto de elevación.</p>
+                    </article>
+                </div>
+            </section>
+
+            <!-- 5. ALERTAS -->
+            <section>
+                <h2>5. Alertas</h2>
+                <p>Clase base <code>.alert</code> con variantes de estado.</p>
+
+                <div class="alert alert-success">Rescate registrado correctamente.</div>
+                <div class="alert alert-error">Faltan datos obligatorios en el formulario.</div>
+                <div class="alert alert-warning">El caso requiere revisión médica urgente.</div>
+                <div class="alert alert-info">Un voluntario revisará el caso en 24 horas.</div>
+            </section>
+
+            <!-- 6. BADGES -->
+            <section>
+                <h2>6. Badges de urgencia</h2>
+                <p>Etiquetas cortas para marcar el nivel de urgencia.</p>
+
+                <p>
+                    <span class="badge badge-alta">alta</span>
+                    <span class="badge badge-media">media</span>
+                    <span class="badge badge-baja">baja</span>
+                    <span class="badge badge-info">info</span>
+                    <span class="badge badge-neutral">neutral</span>
+                </p>
+            </section>
+
+        </main>
+
+        <footer>
+            <p>Refugio Patitas de Esperanza - Montecristi, Ecuador</p>
+            <p>Contacto: patitas@esperanza.org | +593 99 486 7003</p>
+            <p>&copy; 2026 Todos los derechos reservados.</p>
+        </footer>
+
+    </div>
+</body>
+
+</html>
+        
+
