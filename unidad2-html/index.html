@@ -1,5 +1,7 @@
 
 
+
+
 <!DOCTYPE html>
 <html lang="es">
 
@@ -8,18 +10,24 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title> Inicio | Sistema de Rescate  y Adopcion Animal</title>
 
+<link rel="stylesheet" href="style.css">
+
+
+
 </head>
 <body>
-      
-  
+<div class="container">
 
-      <header>
+      <header class="header">
         <img src="assets/img/logo.png" alt="Logo del refugio" width="80">
+        <div class="header-texto">
         <h1> Sistema de control de Rescate y Adopción Animal</h1>
         <p> Refugio Patitas de Esperanza</p>
+        </div>
       </header>
-      <nav> 
-        <ul>
+
+      <nav class="nav-principal"> 
+        <ul class="nav-lista">
             <li><a href="index.html">Inicio</a></li>
             <li><a href="reportar.html">Reportar rescate</a></li>
             <li><a href="rescates.html"> Ver rescates</a></li>
@@ -39,25 +47,31 @@
 
         <section>
             <h2>Resumen del refugio</h2>
-            <article>
+
+            <div class="cards"> 
+
+            <article class="card">
                 <h3>Casos activos</h3>
                 <p> 12 animales en proceso de rescate o tratamiento.</p>
             </article>
-            <article>
+            <article class="card">
                 <h3> Adopción del mes</h3>
                 <p>7 animales encontraron un hogar este mes.</p>
              </article>
-             <article>
+             <article class="card">
                  <h3>Voluntarios</h3>
                  <p> 25 personas colaboraron actualmente con el refugio.</p>
              </article>
+             </div>
+
           </section>
       </main>
        
       <footer> 
         <p> Refugio Patitas de Esperanza - Montecristi, Ecuador</p>
-        <p>Contacto: Patitas@Esperanza.org  | +593 99 486 7003</p>
+        <p>Contacto: patitas@Esperanza.org  | +593 99 486 7003</p>
         <p>&copy; 2026 Todos los derechos reservados. </p>
       </footer>
+      </div>
 </body>
 </html>
