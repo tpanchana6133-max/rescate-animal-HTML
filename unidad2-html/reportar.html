@@ -5,9 +5,14 @@
    
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+   
+    <link rel="stylesheet" href="style.css">
+
 </head>
 
 <body>
+
+    <div class="container"> 
 
     <header>
         <img src="assets/img/logo.png" alt="Logo del refugio" width="80">
@@ -29,20 +34,32 @@
                 Un voluntario revisará el caso.</p>
             
         <form>
-           <label for="titulo">Título del caso: </label>
-           <input type="text" id="titulo" name="titulo" placeholder="Ej. Gato abandonado en un parque">
-           
-           <label for="categoria">Categoria:</label>
-            <select id="categoria" name="categoria">
-                <option value="">Seleccione una categoria</option>
-                <option value="perros">Perros</option>
-                <option value="gatos">Gatos</option>
-                <option value="fauna">Fauna Silvestre</option>
-            </select>
-         <p>Nivel de urgencia médica:</p>
+           <div class="form-group">
+
+           <label class="form-label" for="titulo">Título del caso: </label>
+           <input class="form-input"  type="text" id="titulo" name="titulo" 
+                  placeholder="Ej. Gato abandonado en un parque" required>
+           </div>
+
+          <div class="form-group">
+    <label class="form-label" for="categoria">Categoría:</label>
+    <select class="form-select" id="categoria" name="categoria" required>
+        <option value="">Seleccione una categoría</option>
+        <option value="perros">Perros</option>
+        <option value="gatos">Gatos</option>
+        <option value="fauna">Fauna Silvestre</option>
+    </select>
+            </div>
+
+         
+       <div class="form-group"> 
+        
+         <p class="form-label">Nivel de urgencia médica:</p>
+       
+      
 
          <label>
-            <input type="radio" id="urgencia-alta" name="urgencia" value="alta">
+            <input type="radio" id="urgencia-alta" name="urgencia" value="alta" required>
             alta 
          </label>
 
@@ -55,11 +72,21 @@
             <input type="radio" id="urgencia-baja" name="urgencia" value="baja">
             baja
         </label>
+
+        </div>
+
+       
         
-         <label for="descripcion">Descripción del estado en que se encontró:</label>
-         <textarea id="descripcion" name="descripcion" rows="5"></textarea>
+        <div class="form-group">
+
+       
+         <label class="form-label" for="descripcion">Descripción del estado en que se encontró:</label>
+         <textarea class="form-textarea" id="descripcion" name="descripcion" rows="5" required></textarea>
+         </div>      
+
+         <button type="submit" class="btn btn-primary">Registrar rescate</button>
         </form>
-        <button type="submit">Registrar rescate</button>
+
         </section>
     </main>
     <footer>
@@ -67,5 +94,7 @@
         <p>Contacto: patitas@esperanza.org | +593 99 486 7003</p>
         <p>&copy; 2026 Todos los derechos reservados.</p>
     </footer>
+
+</div>
 </body>
 </html>
